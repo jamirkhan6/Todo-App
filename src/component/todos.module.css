@@ -1,0 +1,10 @@
+.todos {
+    width: 50%;
+    background-color: #111;
+    color: white;
+    padding: 0.5rem;
+    overflow: scroll;
+    scrollbar-width: none;
+    border-radius: 0.6rem;
+    height: 60vh;
+}
